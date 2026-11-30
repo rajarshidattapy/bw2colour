@@ -30,3 +30,6 @@ dill>=0.3.4
 
 # Optional: For better performance
 # cudatoolkit=11.3  # Uncomment if using CUDA (install via conda)
+
+# Evaluation (evaluate.py)
+lpips>=0.1.4
