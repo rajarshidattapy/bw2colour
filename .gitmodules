@@ -1,0 +1,3 @@
+[submodule "services/ddcolor"]
+	path = services/ddcolor
+	url = https://github.com/piddnad/DDColor.git

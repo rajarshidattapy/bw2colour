@@ -1,0 +1,23 @@
+{
+  "model": "piddnad/ddcolor_paper_tiny",
+  "input_size": 512,
+  "device": "cpu",
+  "dataset": "datasets/kodak",
+  "num_images": 24,
+  "evaluated_at": "20261130T051537Z",
+  "delta_e_00": {
+    "mean": 12.399020833333333,
+    "std": 2.1174960058953216,
+    "median": 12.2635,
+    "min": 7.2006,
+    "max": 16.3413
+  },
+  "lpips_alex": {
+    "mean": 0.18407916666666665,
+    "std": 0.04497831865805518,
+    "median": 0.18675,
+    "min": 0.091,
+    "max": 0.2562
+  },
+  "per_image_csv": "results_20261130T051537Z.csv"
+}
